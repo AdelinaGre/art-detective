@@ -1,0 +1,1 @@
+"""Classical visual retrieval pipeline for Art Detective."""

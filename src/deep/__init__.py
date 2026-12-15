@@ -1,0 +1,1 @@
+"""CNN-based visual retrieval pipeline for Art Detective."""
