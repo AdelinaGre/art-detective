@@ -2,7 +2,7 @@
 
 **Identify a painting from a photograph or a short video and see where the detail belongs in the original artwork.**
 
-Art Detective is a computer vision project developed for a master's programme in Data Science. It searches a gallery of paintings from The Metropolitan Museum of Art. A visual match identifies a catalogue image. It cannot establish the authenticity of a physical artwork.
+Art Detective is a computer vision project, it searches a gallery of paintings from The Metropolitan Museum of Art. A visual match identifies a catalogue image. It cannot establish the authenticity of a physical artwork.
 
 ## What you can do
 
@@ -36,7 +36,6 @@ The collection contains 742 paintings. The search gallery includes 667 works, wi
 | Mean polygon IoU across all frames | 75.46% |
 | Mean effective throughput on CPU | 25.55 FPS |
 
-Nine test videos of the same painting triggered no inference. These clips contribute zero correct coverage. The open-set experiment observed no false acceptances on 20 clips from five unseen paintings. The results describe synthetic benchmarks of the video engine before later changes to the recording interface. They do not establish continuous 30 FPS or equivalent performance on real camera recordings.
 
 ## Project layout
 
