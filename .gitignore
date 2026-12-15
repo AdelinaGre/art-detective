@@ -1,0 +1,11 @@
+data/
+artifacts/
+*.pt
+*.pth
+*.faiss
+*.mp4
+*.env*
+.streamlit/secrets.toml
+__pycache__/
+.ipynb_checkpoints/
+.venv/
